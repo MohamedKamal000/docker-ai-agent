@@ -11,7 +11,7 @@ require (
 	github.com/philippgille/chromem-go v0.7.0
 	github.com/schollz/progressbar/v3 v3.19.1
 	github.com/spf13/cobra v1.10.2
-	github.com/tmc/langchaingo v0.1.14
+	github.com/tmc/langchaingo v0.1.15
 	go.etcd.io/bbolt v1.5.0
 	golang.org/x/sync v0.20.0
 )
